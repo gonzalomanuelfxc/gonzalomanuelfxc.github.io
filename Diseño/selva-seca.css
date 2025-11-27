@@ -1,0 +1,111 @@
+/* ===== PALETA =====
+Café seco:     #A5814E
+Arena claro:   #F2E4C9
+Marrón oscuro: #5A3E1B
+Ocre dorado:   #D9A86C
+Blanco:        #FFFFFF
+*/
+
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom, #A5814E, #F2E4C9);
+    font-family: "Poppins", sans-serif;
+    color: #3A2A1A;
+}
+
+/* Botón Regresar */
+.regresar {
+    margin: 20px;
+    padding: 12px 25px;
+    background: #5A3E1B;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: 0.3s ease;
+}
+
+.regresar:hover {
+    background: #F2E4C9;
+    color: #5A3E1B;
+    transform: scale(1.05);
+}
+
+/* Banner */
+.banner {
+    width: 100%;
+    padding: 60px 0;
+    background: rgba(0,0,0,0.25);
+    text-align: center;
+    animation: fadeIn 2s ease;
+}
+
+.titulo {
+    color: #FFFFFF;
+    font-size: 3.2rem;
+    text-shadow: 0 0 12px rgba(0,0,0,0.4);
+    animation: deslizar 2.5s ease;
+}
+
+/* Contenido */
+.contenido {
+    width: 85%;
+    margin: auto;
+    background: rgba(255,255,255,0.2);
+    padding: 25px;
+    border-radius: 15px;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 0 14px rgba(0,0,0,0.3);
+    animation: fadeUp 1.8s ease;
+}
+
+.contenido h2 {
+    border-left: 6px solid #5A3E1B;
+    padding-left: 12px;
+    color: #5A3E1B;
+}
+
+ul li {
+    margin-bottom: 7px;
+}
+
+/* Galería */
+.galeria {
+    width: 85%;
+    margin: 40px auto;
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.foto {
+    width: 32%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 3px solid #5A3E1B;
+    transition: 0.3s;
+}
+
+.foto:hover {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes deslizar {
+    from { opacity: 0; transform: translateY(-30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(35px); }
+    to { opacity: 1; transform: translateY(0); }
+}

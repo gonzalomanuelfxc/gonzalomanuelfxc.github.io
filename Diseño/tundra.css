@@ -1,0 +1,136 @@
+/* PALETA TUNDRA / SABANA FRÍA
+   #d8e3e7  – gris hielo
+   #9bbfc7  – azul grisáceo
+   #2f4858  – azul oscuro elegante
+   #f7f3e9  – crema frío
+   #cdd4d9  – gris nieve
+*/
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #d8e3e7, #cdd4d9);
+    color: #2f4858;
+    padding: 40px 20px;
+    animation: fadeIn 1.2s ease-in-out;
+}
+
+/* Botón regresar */
+.btn-regresar {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #2f4858;
+    color: #f7f3e9;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+    position: fixed;
+    top: 20px;
+    left: 20px;
+}
+
+.btn-regresar:hover {
+    background: #9bbfc7;
+    color: #2f4858;
+}
+
+/* Encabezado */
+.header {
+    text-align: center;
+    margin-bottom: 40px;
+    animation: slideDown 1.2s ease;
+}
+
+.titulo-principal {
+    font-size: 3rem;
+    color: #2f4858;
+}
+
+.subtitulo {
+    color: #2f4858;
+    margin-top: 10px;
+    font-size: 1.3rem;
+    opacity: 0.8;
+}
+
+/* Contenedor general */
+.contenedor {
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Tarjetas */
+.tarjeta {
+    background: #9bbfc7;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 35px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.18);
+    color: #2f4858;
+    animation: fadeUp 1.2s ease;
+}
+
+.tarjeta h2 {
+    margin-bottom: 10px;
+}
+
+/* Animaciones suaves */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Galería */
+.galeria h2 {
+    margin-bottom: 10px;
+    color: #2f4858;
+}
+
+.imagenes {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.imagenes img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+.imagenes img:hover {
+    transform: scale(1.05);
+}

@@ -1,0 +1,100 @@
+/* PALETA OCÉANOS ELEGANTE */
+:root {
+    --azul-marino: #0A2A43;
+    --azul-aqua: #1A8FE3;
+    --azul-profundo: #07365A;
+    --celeste: #D9F3FF;
+    --blanco: #ffffff;
+    --gris-azul: #8FAFC5;
+}
+
+body {
+    background-color: var(--azul-marino);
+    font-family: 'Poppins', sans-serif;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.bioma-container {
+    width: 90%;
+    max-width: 950px;
+    margin: 60px auto;
+    padding: 40px;
+    background: var(--celeste);
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(7, 54, 90, 0.4);
+}
+
+/* TÍTULO PRINCIPAL */
+.titulo-animado {
+    text-align: center;
+    color: var(--azul-aqua);
+    font-size: 2.9rem;
+    font-family: 'Courgette', cursive;
+    margin-bottom: 40px;
+    animation: fade 2.5s ease;
+}
+
+/*  CONTENIDO */
+.bloque {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.bloque:nth-child(even) {
+    flex-direction: row-reverse; /* alterna lados elegantes */
+}
+
+/* TEXTO */
+.texto h2 {
+    color: var(--azul-profundo);
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+.texto p,
+.texto ul li {
+    font-size: 1.1rem;
+    color: #07365A;
+    line-height: 1.7rem;
+}
+
+/* LISTAS */
+.texto ul {
+    margin-left: 20px;
+}
+
+/* IMÁGENES */
+.imagen img {
+    width: 270px;
+    height: 190px;
+    border-radius: 12px;
+    object-fit: cover;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.2);
+}
+
+/*  REGRESO */
+.btn-regresar {
+    display: block;
+    width: fit-content;
+    margin: 40px auto 0;
+    background: var(--azul-profundo);
+    color: var(--blanco);
+    padding: 12px 28px;
+    font-size: 1.1rem;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-regresar:hover {
+    background: var(--azul-aqua);
+}
+
+/* ANIMACIÓN */
+@keyframes fade {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}

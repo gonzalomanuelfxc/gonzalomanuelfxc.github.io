@@ -1,0 +1,151 @@
+/* ---------------------- */
+/*    PALETA DE COLORES   */
+/* ---------------------- */
+/* Arena clara: #F5E8C7
+   Arena dorada: #E6C590
+   Terracota: #C6794E
+   Marrón oscuro: #4E342E
+   Negro suave para texto: #222222 */
+
+/* ---------------------- */
+/*       FUENTES          */
+/* ---------------------- */
+@import url('https://fonts.googleapis.com/css2?family=Courgette&family=Poppins:wght@300;400;600&display=swap');
+
+
+/* ---------------------- */
+/*   FONDO ANIMADO        */
+/* ---------------------- */
+body.desert-background {
+    background: linear-gradient(180deg, #F5E8C7, #E6C590, #C6794E);
+    background-size: 400% 400%;
+    animation: desertMove 12s ease-in-out infinite;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+@keyframes desertMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+
+/* ---------------------- */
+/*   CONTENEDOR GENERAL   */
+/* ---------------------- */
+.contenedor {
+    width: 85%;
+    max-width: 900px;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.8);
+    padding: 35px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    border-radius: 22px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+    backdrop-filter: blur(6px);
+}
+
+
+/* ---------------------- */
+/*     ANIMACIÓN FADE     */
+/* ---------------------- */
+.fade-in {
+    opacity: 0;
+    animation: smoothFade 1.5s ease forwards;
+}
+
+@keyframes smoothFade {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+
+/* ---------------------- */
+/*        TÍTULOS         */
+/* ---------------------- */
+.titulo-principal {
+    font-family: 'Courgette', cursive;
+    font-size: 3rem;
+    color: #4E342E;
+    text-align: center;
+    margin-bottom: 20px;
+
+    animation: titleSlide 2s ease forwards;
+    opacity: 0;
+}
+
+@keyframes titleSlide {
+    0% { opacity: 0; transform: translateY(-25px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+h2 {
+    color: #C6794E;
+    margin-top: 25px;
+    font-size: 1.6rem;
+}
+
+
+/* ---------------------- */
+/*         TEXTO          */
+/* ---------------------- */
+p, li {
+    color: #222222;
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+
+/* ---------------------- */
+/*   IMÁGENES DEL BIOMA   */
+/* ---------------------- */
+.imagenes-desierto {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.imagenes-desierto img {
+    width: 28%;
+    min-width: 200px;
+    border-radius: 14px;
+    border: 3px solid #C6794E;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.imagenes-desierto img:hover {
+    transform: scale(1.07);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+}
+
+
+/* ---------------------- */
+/*     BOTÓN REGRESAR     */
+/* ---------------------- */
+.btn-regresar {
+    display: inline-block;
+    padding: 12px 25px;
+    margin-top: 30px;
+    background: #4E342E;
+    color: white;
+    text-decoration: none;
+    font-size: 1.1rem;
+    border-radius: 10px;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.btn-regresar:hover {
+    background: #C6794E;
+    transform: scale(1.06);
+}

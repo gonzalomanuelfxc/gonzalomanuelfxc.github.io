@@ -1,0 +1,133 @@
+/* FUENTE ELEGANTE */
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@300;400;600&display=swap');
+
+/* COLORES BASE */
+:root {
+    --fondo: #f4e7d2;
+    --tarjeta: #fffaf2;
+    --borde: #c9a574;
+    --titulo: #8c5e2b;
+    --texto: #42321a;
+    --boton: #d9a441;
+    --boton-hover: #b7842d;
+}
+
+/* GENERAL */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+    background: var(--fondo);
+    color: var(--texto);
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* BOTÓN DE REGRESO */
+.btn-regresar {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    background: var(--boton);
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-regresar:hover {
+    background: var(--boton-hover);
+    transform: scale(1.05);
+}
+
+/* ENCABEZADO */
+.header {
+    text-align: center;
+    padding: 70px 20px 40px;
+    animation: slideDown 1s ease-out;
+}
+
+.titulo-principal {
+    font-family: 'DM Serif Display', serif;
+    font-size: 3rem;
+    color: var(--titulo);
+}
+
+.subtitulo {
+    font-size: 1.2rem;
+    opacity: 0.8;
+}
+
+/* CONTENEDOR */
+.contenedor {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* TARJETAS ELEGANTES */
+.tarjeta {
+    background: var(--tarjeta);
+    padding: 25px;
+    margin: 25px 0;
+    border-left: 6px solid var(--borde);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    animation: fadeUp 1s ease forwards;
+}
+
+.tarjeta h2 {
+    font-family: 'DM Serif Display', serif;
+    color: var(--titulo);
+    margin-top: 0;
+}
+
+/* GALERÍA */
+.galeria {
+    margin-top: 40px;
+}
+
+.galeria h2 {
+    text-align: center;
+    font-family: 'DM Serif Display', serif;
+    color: var(--titulo);
+}
+
+.imagenes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.imagenes img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.imagenes img:hover {
+    transform: scale(1.06);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+/* ANIMACIONES */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fadeUp {
+    from { transform: translateY(40px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes slideDown {
+    from { transform: translateY(-40px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}

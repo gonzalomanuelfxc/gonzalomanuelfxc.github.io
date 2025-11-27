@@ -1,0 +1,99 @@
+/* ===== PALETA DE COLORES =====
+Azul noche   #0B1D2C
+Azul gris    #26455E
+Azul hielo   #89A7C2
+Gris claro   #E3E8ED
+Blanco       #FFFFFF
+*/
+
+/* Fondo general */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(to bottom, #0B1D2C, #26455E);
+    color: #E3E8ED;
+}
+
+/* Título */
+.titulo h1 {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 3rem;
+    color: #89A7C2;
+    text-shadow: 0 0 10px #000;
+    animation: fadeIn 2s ease;
+}
+
+/* Botón regresar */
+.regresar {
+    margin: 20px;
+    padding: 12px 25px;
+    font-size: 1.1rem;
+    background: #89A7C2;
+    border: none;
+    border-radius: 30px;
+    color: #0B1D2C;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.regresar:hover {
+    background: #E3E8ED;
+    transform: scale(1.05);
+}
+
+/* Texto general */
+.contenido {
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+    background: rgba(11, 29, 44, 0.55);
+    backdrop-filter: blur(4px);
+    border-radius: 15px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.3);
+    animation: slideUp 1.5s ease;
+}
+
+.contenido h2 {
+    color: #E3E8ED;
+    border-left: 5px solid #89A7C2;
+    padding-left: 10px;
+}
+
+/* ===== Galería ===== */
+
+.galeria {
+    margin: 40px auto;
+    width: 85%;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    animation: fadeIn 2.5s ease;
+}
+
+.galeria .foto {
+    width: 32%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 3px solid #89A7C2;
+    transition: 0.3s;
+}
+
+.galeria .foto:hover {
+    transform: scale(1.05);
+    filter: brightness(1.15);
+}
+
+/* ===== Animaciones ===== */
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
